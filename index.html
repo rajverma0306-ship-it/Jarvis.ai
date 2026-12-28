@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nitin & Yukta’s wedding</title>
+<meta name="claude:search" content="A mobile wedding invitation for Nitin and Yukta. Guests see the couple’s names under a starry sky with marigold strings, a countdown, each function with time and dress colour, a map link and family details.">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel+Decorative:wght@700&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f8ebc6;--ink:#432806;--card:#fff8e3;--accent:#855c08}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#1c1103;--ink:#f8e7bb;--card:#2d1d06;--accent:#ecc766}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#1c1103;--ink:#f8e7bb;--card:#2d1d06;--accent:#ecc766}
+*{box-sizing:inherit;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:300 17px/1.6 Mukta,system-ui,sans-serif;text-align:center}
+main{max-width:480px;margin:auto}
+h1,h2,h3{font-family:'Yatra One',Georgia,serif;font-weight:400;line-height:1.25}
+.hero{position:relative;overflow:hidden;min-height:92vh;display:flex;flex-direction:column;justify-content:center;padding:90px 24px 40px;color:#fff3da;background:#17123a}
+.photo{position:absolute;inset:-20px;background:radial-gradient(circle at 50% 100%,#8c1c3c,transparent 65%),linear-gradient(#0f0c2c,#2a1c52);background-size:cover;background-position:center;animation:zoom 20s ease-in-out infinite alternate}
+.photo.has{filter:blur(5px) brightness(.45)}
+@keyframes zoom{to{transform:scale(1.12)}}
+.stars{position:absolute;inset:0;background-image:radial-gradient(1.5px 1.5px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 90px 80px,#ffe6a8,transparent),radial-gradient(1px 1px at 140px 20px,#fff,transparent);background-size:170px 140px;opacity:.6}
+.toran{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;padding:0 6px}
+.toran i{width:16px;height:var(--h);background:radial-gradient(circle,#ffd04a 25%,#f08a12 55%,transparent 62%) 0 0/16px 15px repeat-y;transform-origin:top;animation:sway 4s ease-in-out infinite alternate}
+@keyframes sway{from{rotate:-2deg}to{rotate:2deg}}
+.frame{position:relative;border:1px solid #e6bd68;border-radius:200px 200px 8px 8px;padding:64px 14px 30px;outline:1px solid #e6bd6866;outline-offset:6px}
+h1{font-size:clamp(42px,13vw,60px);color:#ffd98a}
+.amp{display:block;font-size:30px;color:#fff3da}
+section{padding:44px 20px 0}
+h2{font-size:30px;color:var(--accent);margin-bottom:14px}
+.count{display:grid;grid-template-columns:repeat(4,1fr)}
+.count b{display:block;font:400 34px 'Yatra One',serif}
+.fn{background:var(--card);border-radius:90px 90px 10px 10px;border-bottom:8px solid var(--c);padding:30px 18px 20px;margin-bottom:18px}
+.fn h3{font-size:24px}
+.fn strong{display:block;font-weight:600}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--c);vertical-align:-1px;margin-right:4px;box-shadow:0 0 0 1px #8886}
+.btn{display:inline-block;margin-top:14px;padding:12px 26px;border-radius:40px;background:#8c1c3c;color:#fff;text-decoration:none;font-weight:600;border:0}
+footer{padding:50px 20px 60px}
+#music{position:fixed;right:14px;bottom:0;margin-bottom:calc(14px + env(safe-area-inset-bottom,0px))}
+.photo{background:radial-gradient(circle at 50% 45%,#8a0f2e,#2b0410 75%)}
+.frame{border-width:2px;box-shadow:0 0 0 12px #2b041055,0 0 50px #f0c36a55,inset 0 0 30px #f0c36a33}
+h1{background:linear-gradient(100deg,#b98a2f 20%,#fff3bd 40%,#d9a441 60%,#fff3bd 80%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.amp{-webkit-text-fill-color:#fff3da}
+.open h1{animation:shine 4s linear infinite,rise 1.4s .9s both}
+.open .frame>p{animation:rise 1.2s 1.7s both}
+@keyframes shine{to{background-position:-250% 0}}
+@keyframes rise{from{opacity:0;translate:0 30px;scale:.85}}
+h2::after{content:'❖';display:block;font-size:14px;color:#c9962f}
+.fn{border:1px solid #c9962f;border-bottom:8px solid var(--c);box-shadow:inset 0 0 0 5px var(--card),inset 0 0 0 6px #c9962f88}
+.rv{opacity:0;translate:0 40px;transition:opacity .8s,translate .8s}.rv.in{opacity:1;translate:0}
+body:not(.open){overflow:hidden;height:100%}
+#curtain{position:fixed;inset:0;z-index:20;border:0;background:none;cursor:pointer;overflow:hidden;font:400 20px 'Yatra One',serif;color:#3b0d18;transition:visibility 0s 2s}
+#curtain i{position:absolute;top:0;bottom:0;width:51%;background:repeating-linear-gradient(90deg,#4a0314 0,#a3143a 24px,#4a0314 48px);border:solid #d9a441;transition:transform 1.9s cubic-bezier(.7,0,.25,1)}
+#curtain i:first-child{left:0;border-width:0 4px 0 0;transform-origin:left}
+#curtain i:nth-child(2){right:0;border-width:0 0 0 4px;transform-origin:right}
+#curtain span{position:absolute;left:50%;top:50%;translate:-50% -50%;width:170px;height:170px;border-radius:50%;display:grid;place-content:center;background:radial-gradient(circle,#fff0b5,#c9962f);box-shadow:0 0 0 6px #4a0314,0 0 0 9px #f0c36a,0 0 60px #f0c36a;animation:pulse 1.8s ease-in-out infinite alternate;transition:opacity .5s}
+#curtain b{font-weight:400;font-size:44px}
+@keyframes pulse{to{scale:1.08}}
+.open #curtain{visibility:hidden}
+.open #curtain i{transform:translateX(-100%) scaleX(.4)}
+.open #curtain i:nth-child(2){transform:translateX(100%) scaleX(.4)}
+.open #curtain span{opacity:0}
+.petal{position:fixed;top:-20px;width:12px;height:16px;border-radius:80% 0;background:#f59a16;pointer-events:none;z-index:15;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(50px,110vh) rotate(540deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.petal{display:none}}
+body{font:500 19px/1.55 'Cormorant Garamond',Georgia,serif;background:radial-gradient(circle at 50% 0,#e7b94433,transparent 320px) var(--bg)}
+h2,h3,.count b{font-family:'Cinzel Decorative',Georgia,serif;font-weight:700}
+h2{font-size:25px}.fn h3{font-size:20px;color:var(--accent)}.count b{font-size:28px;color:var(--accent)}
+h1{font-family:'Great Vibes',cursive;font-size:clamp(64px,21vw,96px);line-height:1.05;padding:0 8px}
+.amp{font-family:'Great Vibes',cursive;font-size:44px}
+.photo{background:radial-gradient(circle at 50% 45%,#7a5410,#3a1d05 55%,#140a01)}
+.frame{border-color:#f6d77c}
+.fn{border-width:2px 2px 8px;border-color:#cfa13a #cfa13a var(--c);box-shadow:inset 0 0 0 5px var(--card),inset 0 0 0 6px #cfa13a,0 10px 26px #7a541033}
+.btn{background:linear-gradient(120deg,#a9781a,#ffe9a3,#b98a2f);color:#3a1d05;font:700 17px 'Cormorant Garamond',serif}
+#curtain{font:700 17px 'Cormorant Garamond',serif}
+#curtain b{font:400 48px 'Great Vibes',cursive}
+#curtain i{border-image:linear-gradient(#fff0b5,#a9781a,#fff0b5) 1}
+.rose{display:block;width:100%;filter:drop-shadow(0 4px 5px #0006)}
+.bloom{position:absolute;width:104px;z-index:2;animation:breathe 4s ease-in-out infinite alternate}
+@keyframes breathe{to{rotate:14deg;scale:1.08}}
+.div{width:58px;margin:0 auto 10px}
+.petal{width:17px;height:19px;border-radius:75% 8% 70% 55%;background:radial-gradient(circle at 30% 25%,#ff8da0,#c8103c 55%,#73041f)}
+@keyframes fall{25%{translate:30px 0}75%{translate:-30px 0}to{transform:translateY(110vh) rotateX(720deg) rotate(360deg)}}
+</style>
+</head>
+<body>
+<button id="curtain" aria-label="Open the invitation"><i></i><i></i><span><b>N & Y</b>Tap to open</span></button>
+<main>
+<header class="hero">
+<div class="photo" id="photo"></div><div class="stars"></div>
+<div class="toran" id="toran" aria-hidden="true"></div>
+<div class="frame">
+<p>You are invited to the wedding of</p>
+<h1>Nitin<span class="amp">&</span>Yukta</h1>
+<p>Friday, 12 February 2027<br>Prince Garden, Bhagwanpur, Haridwar</p>
+</div>
+</header>
+
+<section>
+<h2>Nitin Sharma</h2>
+<p>Son of Mr. Rakesh Sharma & Mrs. Bobi Sharma<br>R/o. Vill. Khudabakspur Majra, Badgaon, Distt. Saharanpur, U.P.</p>
+<h2 style="margin-top:28px">Yukta Sharma</h2>
+<p>Daughter of Mr. Mukesh Sharma & Mrs. Babli Sharma<br>Granddaughter of Late Mr. Mahendra Sharma & Late Mrs. Urmila Sharma</p>
+</section>
+
+<section><h2>Until the barat</h2><div class="count" id="count" aria-live="off"></div></section>
+
+<section id="events"><h2>Celebrations</h2></section>
+
+<section>
+<h2>Venue</h2>
+<p>Prince Garden, Makkhanpur, Bhagwanpur, Haridwar, U.K.</p>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Prince+Garden+Makkhanpur+Bhagwanpur+Haridwar">Open in Google Maps</a>
+<p style="margin-top:18px">Residence: Near Toll Plaza, Samrat Properties, Bhagwanpur - 247661, Distt. Haridwar, U.K.</p>
+</section>
+
+<footer>
+<h2>With love, the Sharma families</h2>
+<p>Mukesh Sharma & Rakesh Sharma families</p>
+<p style="margin-top:20px"><b>R.S.V.P.</b><br>Sudhir Sharma, Vinod Sharma (Titu), Rakesh Sharma, Hitesh Sharma, Yogesh Sharma, Lalchand Sharma</p>
+<p style="margin-top:20px"><b>W.B.C.F.</b><br>Sumit Sharma, Amit Sharma (Avi), Ankit Sharma, Aaryan Sharma (Rinku), Arpit Sharma, Naman Sharma, Harshit Sharma, Aayush Sharma</p>
+</footer>
+</main>
+<button class="btn" id="music" hidden>Play music</button>
+<script>
+// Add the card scan and song here as data: URIs
+const PHOTO='', MUSIC='';
+const $=id=>document.getElementById(id);
+if(PHOTO){$('photo').style.backgroundImage=`url(${PHOTO})`;$('photo').classList.add('has')}
+if(MUSIC){const a=new Audio(MUSIC),b=$('music');a.loop=true;b.hidden=false;
+b.onclick=()=>a.paused?a.play():a.pause();a.onplay=()=>b.textContent='Pause music';a.onpause=()=>b.textContent='Play music'}
+[92,62,44,30,22,18,22,30,44,62,92].forEach((h,i)=>{const s=document.createElement('i');s.style.setProperty('--h',h+'px');s.style.animationDelay=-i*.4+'s';$('toran').append(s)});
+const home='Home: Near Toll Plaza, Samrat Properties, Bhagwanpur, Haridwar, U.K.', garden='Prince Garden, Makkhanpur, Bhagwanpur, Haridwar, U.K.';
+[['Sunderkand Path & Parshad Vitran','Saturday, 6 February 2027','3:00 p.m. (Parshad Vitran 6:00 p.m.)',home,'Traditional festive, saffron & gold','linear-gradient(90deg,#f4801f,#d4a534)'],
+['Haldi','Sunday, 7 February 2027','4:00 p.m.',home,'Wear yellow','#f2c40f'],
+['Mehandi','Thursday, 11 February 2027','6:00 p.m.',home,'Wear green','#2e8b47'],
+['Barat, Dinner & Vidai','Friday, 12 February 2027','Barat 6:00 p.m., Dinner 7:00 p.m.<br>Vidai (Taron ki chhaon mein)',garden,'Festive, red & gold','linear-gradient(90deg,#b3132f,#d4a534)'],
+['Reception','Date to be confirmed','Time to be confirmed',garden,'Festive, emerald & gold','linear-gradient(90deg,#0f7a5a,#d4a534)']]
+.forEach(([n,d,t,p,w,c])=>$('events').insertAdjacentHTML('beforeend',`<article class="fn" style="--c:${c.split(',')[1]||c}"><h3>${n}</h3><strong>${d}</strong><p>${t}<br>${p}</p><p><span class="dot" style="background:${c}"></span> ${w}</p></article>`));
+const end=new Date('2027-02-12T18:00:00+05:30');
+function tick(){let s=Math.max(0,(end-Date.now())/1000|0);
+$('count').innerHTML=s?[[86400,'days'],[3600,'hours'],[60,'minutes'],[1,'seconds']].map(([u,l])=>{const v=s/u|0;s%=u;return`<div><b>${v}</b>${l}</div>`}).join(''):'<p style="grid-column:1/-1">The celebrations have begun</p>'}
+tick();setInterval(tick,1000);
+const P='M0 0C-30-6-34-40-10-45Q0-40 10-45C34-40 30-6 0 0';
+const rose='<svg class="rose" viewBox="-50 -50 100 100" aria-hidden="true">'+[[1.05,0,'#8d0626'],[.86,36,'#b30d33'],[.68,0,'#cf1a42'],[.5,36,'#a80a30'],[.34,0,'#e0355a'],[.2,36,'#8d0626']].map(([s,o,c])=>[0,72,144,216,288].map(a=>`<path d="${P}" fill="${c}" stroke="#ff8fa3" stroke-width="1" transform="rotate(${a+o}) scale(${s})"/>`).join('')).join('')+'</svg>';
+const hero=document.querySelector('.hero');
+['left:-30px;top:25%','right:-30px;top:45%','left:-20px;bottom:-10px','right:-20px;bottom:-10px'].forEach(pos=>hero.insertAdjacentHTML('beforeend',`<div class="bloom" style="${pos}">${rose}</div>`));
+document.querySelectorAll('section>h2,footer>h2').forEach(h=>h.insertAdjacentHTML('beforebegin',`<div class="div">${rose}</div>`));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}));
+document.querySelectorAll('section:not(#events),.fn,footer').forEach(el=>{el.classList.add('rv');io.observe(el)});
+$('curtain').onclick=()=>{document.body.classList.add('open');if(MUSIC)$('music').click();
+for(let i=0;i<22;i++){const p=document.createElement('div');p.className='petal';p.style.cssText=`left:${Math.random()*100}%;animation-duration:${6+Math.random()*6}s;animation-delay:${1+Math.random()*6}s`;p.style.scale=.6+Math.random()*.8;document.body.append(p)}};
+</script>
+</body>
+</html>
